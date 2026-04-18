@@ -4,7 +4,7 @@ import os
 
 URI = "bolt://localhost:7687"
 USER = "neo4j"
-PASSWORD = "riddimagenius0958"
+PASSWORD = ""
 
 driver = GraphDatabase.driver(URI, auth=(USER, PASSWORD))
 
